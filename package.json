@@ -1,0 +1,15 @@
+{
+  "name": "sistema-clientes-electron-mysql-xampp-jose-carbajal",
+  "version": "1.0.0",
+  "description": "Sistema de gestión de clientes con Electron, MySQL y XAMPP",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "Jose Carbajal",
+  "license": "ISC",
+  "dependencies": {
+    "electron": "^31.0.0",
+    "mysql2": "^3.11.0"
+  }
+}
